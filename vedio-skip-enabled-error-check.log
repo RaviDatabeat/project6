@@ -1,0 +1,32 @@
+2025-12-31 10:25:59,468 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 10:25:59,919 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 10:25:59,920 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 10:25:59,921 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 10:25:59,922 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:00,531 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:01,118 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 10:26:01,118 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:01,430 | INFO | gamservices | 16654720845 Report job status: IN_PROGRESS
+2025-12-31 10:26:31,433 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:31,740 | INFO | gamservices | 16654720845 Report job status: COMPLETED
+2025-12-31 10:26:31,741 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:32,578 | INFO | gamservices | 16654720845 Report is ready.
+2025-12-31 10:26:32,578 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654720845-626207f2-a6d2-4ed5-8d68-7c39de392b6e?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767195093&Signature=jKLC3xxMy3sMSz%2BlV0ODDQuGSgEtykxGgLXkJlyKs6t3ny3Q4ZpQKBki39FsqM78cNRoNgCMlPsdAf6AiK5JM0QK0CJM8MYLTd9u3BPYJCqIoO8Mbt4XLj7si3YcxnDJU0xyUvNdJ2kd67jrqK8YkuIdj38xQjPLQS1fekIB2fY4fqc4Ujf%2BQlHj9PuP2BPfEUTqekzkl2kc1nZmU8%2BCcYeflySczjjJxSG/R4JF/DA4rI7bJO8m5WXLcNeMqokxX/WQejPCFSY%2BmrGmz8TPhny%2BFuTy0OYVe8FpWXLofhaLMOUwjSv4km028PVrQ4IH5cqeTRxi/3C1zpPHaBf71A%3D%3D
+2025-12-31 10:26:33,287 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 10:26:33,288 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:33,797 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:34,400 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 10:26:34,401 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:26:34,710 | INFO | gamservices | 16654722094 Report job status: IN_PROGRESS
+2025-12-31 10:27:04,712 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:27:05,031 | INFO | gamservices | 16654722094 Report job status: COMPLETED
+2025-12-31 10:27:05,033 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:27:05,950 | INFO | gamservices | 16654722094 Report is ready.
+2025-12-31 10:27:05,951 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654722094-f1e226ae-11be-4c8c-858e-c2cba351390d?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767195126&Signature=ShjfBuryEWxlw3AycLop8xlLNma3FVZXWq4tV3EaIj7WfJKf3tGoPbuINofEwLxidnjz2OUh%2BQgQDSbaXvu2ErF/MmSlYhp4UzJSvy8MaQzqT3VOBUd2jxt9tsizWBp%2BoyTcs%2Bnd1eG2H6OgqTh2I6bOpYZEIZcNP3ByOxVj%2Bt2cdMWiJg8VIxTmQ8QNiMUpBeiF4%2Blh5y8bO0gixiHkbc/pn9i617eb7sH59mrCj0R/wdOEYDu%2BLhXMZDpuUQy4jwc9DOm0Zd4Vk0JhcCfx%2BRSMC2h7afPSGV8CjDAmVxs/etUKQNL8J%2BV8hDYWWTdpTKNfXDL3AhXJSJbDya0ouQ%3D%3D
+2025-12-31 10:27:08,787 | INFO | __main__ | No existing S3 dataset found at s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv: No files Found on: s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv.
+2025-12-31 10:27:09,115 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 10:27:09,118 | INFO | __main__ | Sending Slack alert for 16s Skip Not Enabled Alert
+2025-12-31 10:27:09,534 | INFO | slack_notification | Slack alert sent successfully
+2025-12-31 10:27:12,063 | INFO | __main__ | Updated S3 state at s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv with 1 keys
+2025-12-31 10:27:12,063 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 10:27:15,511 | INFO | slack_notification | Slack alert sent successfully

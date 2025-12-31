@@ -1,0 +1,938 @@
+2025-12-29 13:04:16,341 | ERROR | root | Uncaught exception: Env variable GOOGLE_ADS_REPORT_ID2 not found
+2025-12-29 13:04:16,341 | ERROR | root | Traceback (most recent call last):
+  File "c:\work\vevo\vevo_6_project\main.py", line 275, in <module>
+    main()
+  File "c:\work\vevo\vevo_6_project\main.py", line 178, in main
+    google_ads_report_id2= int(get_env("GOOGLE_ADS_REPORT_ID2"))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\work\vevo\vevo_6_project\utils.py", line 25, in get_env
+    raise ValueError(f"Env variable {key} not found")
+ValueError: Env variable GOOGLE_ADS_REPORT_ID2 not found
+
+2025-12-29 13:04:16,675 | INFO | slack_notification | Slack alert sent successfully
+2025-12-29 13:04:17,262 | WARNING | botocore.credentials | Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 600, in _protected_refresh
+    metadata = self._refresh_using()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 750, in fetch_credentials
+    return self._get_cached_credentials()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 760, in _get_cached_credentials
+    response = self._get_credentials()
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 2328, in _get_credentials
+    raise UnauthorizedSSOTokenError()
+botocore.exceptions.UnauthorizedSSOTokenError: The SSO session associated with this profile has expired or is otherwise invalid. To refresh this SSO session run aws sso login with the corresponding profile.
+2025-12-29 13:04:17,624 | INFO | slack_notification | Slack alert sent successfully
+2025-12-29 13:04:17,634 | WARNING | botocore.credentials | Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 600, in _protected_refresh
+    metadata = self._refresh_using()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 750, in fetch_credentials
+    return self._get_cached_credentials()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 760, in _get_cached_credentials
+    response = self._get_credentials()
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 2328, in _get_credentials
+    raise UnauthorizedSSOTokenError()
+botocore.exceptions.UnauthorizedSSOTokenError: The SSO session associated with this profile has expired or is otherwise invalid. To refresh this SSO session run aws sso login with the corresponding profile.
+2025-12-29 13:06:47,275 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 13:06:51,544 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpbo94us09/creds.json
+                    
+2025-12-29 13:06:52,448 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 13:06:52,813 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 13:06:52,813 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 13:06:52,813 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 13:06:52,815 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:06:53,410 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:06:53,713 | WARNING | googleads.soap | Error summary: {'faultMessage': '[NotNullError.NULL @ reportJob.reportQuery]', 'requestId': 'b4eebb0a217945feff2d1d1324776959', 'responseTime': '239', 'serviceName': 'ReportService', 'methodName': 'runReportJob'}
+2025-12-29 13:06:53,713 | ERROR | root | Uncaught exception: [NotNullError.NULL @ reportJob.reportQuery]
+2025-12-29 13:06:53,768 | ERROR | root | Traceback (most recent call last):
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\googleads\common.py", line 982, in MakeSoapRequest
+    return soap_service_method(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\proxy.py", line 46, in __call__
+    return self._proxy._binding.send(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 135, in send
+    return self.process_reply(client, operation_obj, response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 229, in process_reply
+    return self.process_error(doc, operation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 329, in process_error
+    raise Fault(
+zeep.exceptions.Fault: [NotNullError.NULL @ reportJob.reportQuery]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\work\vevo\vevo_6_project\main.py", line 275, in <module>
+    main()
+  File "c:\work\vevo\vevo_6_project\main.py", line 228, in main
+    delivery_df1 = run_report(client, google_ads_report_id1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\work\vevo\vevo_6_project\main.py", line 24, in run_report
+    job = client.run_report(report)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\work\vevo\vevo_6_project\gamservices.py", line 235, in run_report
+    report_job_response = self.report_service.runReportJob(report_job)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\googleads\common.py", line 994, in MakeSoapRequest
+    raise googleads.errors.GoogleAdsServerFault(
+googleads.errors.GoogleAdsServerFault: [NotNullError.NULL @ reportJob.reportQuery]
+
+2025-12-29 13:06:54,123 | INFO | slack_notification | Slack alert sent successfully
+2025-12-29 13:06:54,423 | WARNING | botocore.credentials | Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 600, in _protected_refresh
+    metadata = self._refresh_using()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 750, in fetch_credentials
+    return self._get_cached_credentials()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 760, in _get_cached_credentials
+    response = self._get_credentials()
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 2328, in _get_credentials
+    raise UnauthorizedSSOTokenError()
+botocore.exceptions.UnauthorizedSSOTokenError: The SSO session associated with this profile has expired or is otherwise invalid. To refresh this SSO session run aws sso login with the corresponding profile.
+2025-12-29 13:06:54,773 | INFO | slack_notification | Slack alert sent successfully
+2025-12-29 13:06:54,779 | WARNING | botocore.credentials | Refreshing temporary credentials failed during mandatory refresh period.
+Traceback (most recent call last):
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 600, in _protected_refresh
+    metadata = self._refresh_using()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 750, in fetch_credentials
+    return self._get_cached_credentials()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 760, in _get_cached_credentials
+    response = self._get_credentials()
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\botocore\credentials.py", line 2328, in _get_credentials
+    raise UnauthorizedSSOTokenError()
+botocore.exceptions.UnauthorizedSSOTokenError: The SSO session associated with this profile has expired or is otherwise invalid. To refresh this SSO session run aws sso login with the corresponding profile.
+2025-12-29 13:11:31,644 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 13:11:31,705 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpi60xa2n3/creds.json
+                    
+2025-12-29 13:11:32,006 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 13:11:32,422 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 13:11:32,422 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 13:11:32,422 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 13:11:32,428 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:11:33,035 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:11:33,370 | WARNING | googleads.soap | Error summary: {'faultMessage': '[NotNullError.NULL @ reportJob.reportQuery]', 'requestId': '60332a88033cc0ff31e44152ecee406b', 'responseTime': '248', 'serviceName': 'ReportService', 'methodName': 'runReportJob'}
+2025-12-29 13:11:33,370 | ERROR | root | Uncaught exception: [NotNullError.NULL @ reportJob.reportQuery]
+2025-12-29 13:11:33,378 | ERROR | root | Traceback (most recent call last):
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\googleads\common.py", line 982, in MakeSoapRequest
+    return soap_service_method(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\proxy.py", line 46, in __call__
+    return self._proxy._binding.send(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 135, in send
+    return self.process_reply(client, operation_obj, response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 229, in process_reply
+    return self.process_error(doc, operation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\zeep\wsdl\bindings\soap.py", line 329, in process_error
+    raise Fault(
+zeep.exceptions.Fault: [NotNullError.NULL @ reportJob.reportQuery]
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\work\vevo\vevo_6_project\main.py", line 275, in <module>
+    main()
+  File "c:\work\vevo\vevo_6_project\main.py", line 228, in main
+    delivery_df1 = run_report(client, google_ads_report_id1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\work\vevo\vevo_6_project\main.py", line 24, in run_report
+    job = client.run_report(report)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\work\vevo\vevo_6_project\gamservices.py", line 235, in run_report
+    report_job_response = self.report_service.runReportJob(report_job)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\vevo\vevo_6_project\.venv\Lib\site-packages\googleads\common.py", line 994, in MakeSoapRequest
+    raise googleads.errors.GoogleAdsServerFault(
+googleads.errors.GoogleAdsServerFault: [NotNullError.NULL @ reportJob.reportQuery]
+
+2025-12-29 13:11:33,710 | INFO | slack_notification | Slack alert sent successfully
+2025-12-29 13:12:19,793 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 13:12:19,835 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmptgxvcfn5/creds.json
+                    
+2025-12-29 13:12:20,241 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 13:12:20,988 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 13:12:20,988 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 13:12:20,988 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 13:12:20,988 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:12:22,007 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:12:22,419 | WARNING | googleads.soap | Error summary: {'faultMessage': '[NotNullError.NULL @ reportJob.reportQuery]', 'requestId': '84454af3a53e610b1d39284ea5cfa13d', 'responseTime': '277', 'serviceName': 'ReportService', 'methodName': 'runReportJob'}
+2025-12-29 13:12:22,419 | ERROR | root | Uncaught exception: [NotNullError.NULL @ reportJob.reportQuery]
+2025-12-29 13:12:33,946 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 13:12:34,011 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp9g1wjyxg/creds.json
+                    
+2025-12-29 13:12:34,516 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 13:12:35,062 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 13:12:35,062 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 13:12:35,062 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 13:12:35,062 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:12:35,781 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:12:36,139 | WARNING | googleads.soap | Error summary: {'faultMessage': '[NotNullError.NULL @ reportJob.reportQuery]', 'requestId': '5ee292f9cf7f6fbed7a541433dec52b2', 'responseTime': '236', 'serviceName': 'ReportService', 'methodName': 'runReportJob'}
+2025-12-29 13:12:36,139 | ERROR | root | Uncaught exception: [NotNullError.NULL @ reportJob.reportQuery]
+2025-12-29 13:14:23,713 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 13:14:23,753 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp024n9h7n/creds.json
+                    
+2025-12-29 13:14:24,057 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 13:14:24,816 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 13:14:24,823 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 13:14:24,823 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 13:14:24,823 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:14:25,615 | INFO | __main__ | Fetched report object: {
+    'id': 16521679604,
+    'name': 'Duration Check - 480x360 15s (16 max) MM',
+    'reportQuery': None,
+    'isCompatibleWithApiVersion': False
+}
+2025-12-29 13:14:25,615 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:14:26,225 | WARNING | googleads.soap | Error summary: {'faultMessage': '[NotNullError.NULL @ reportJob.reportQuery]', 'requestId': '73791136bcf4938fe8779788c61d6dc2', 'responseTime': '508', 'serviceName': 'ReportService', 'methodName': 'runReportJob'}
+2025-12-29 13:14:26,225 | ERROR | root | Uncaught exception: [NotNullError.NULL @ reportJob.reportQuery]
+2025-12-29 13:28:05,380 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 13:28:06,326 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp0m7eye07/creds.json
+                    
+2025-12-29 13:28:06,708 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 13:28:07,471 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 13:28:07,471 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 13:28:07,472 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 13:28:07,472 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:28:08,082 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:28:08,410 | WARNING | googleads.soap | Error summary: {'faultMessage': '[NotNullError.NULL @ reportJob.reportQuery]', 'requestId': '0a926142c63341b8f64e384ed91bb344', 'responseTime': '257', 'serviceName': 'ReportService', 'methodName': 'runReportJob'}
+2025-12-29 13:28:08,412 | ERROR | root | Uncaught exception: [NotNullError.NULL @ reportJob.reportQuery]
+2025-12-29 13:50:58,956 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 13:50:59,078 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp3v8z_poc/creds.json
+                    
+2025-12-29 13:50:59,451 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 13:50:59,927 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 13:50:59,927 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 13:50:59,927 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 13:50:59,928 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:51:00,506 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 13:51:00,830 | WARNING | googleads.soap | Error summary: {'faultMessage': '[NotNullError.NULL @ reportJob.reportQuery]', 'requestId': 'd7aca4db210031cdaa31ff0f129e76c9', 'responseTime': '254', 'serviceName': 'ReportService', 'methodName': 'runReportJob'}
+2025-12-29 14:07:58,735 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 14:07:58,796 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp3q2gv3f5/creds.json
+                    
+2025-12-29 14:07:59,588 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 14:07:59,934 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 14:07:59,934 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 14:07:59,935 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 14:07:59,937 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 14:08:00,472 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521679604
+2025-12-29 14:08:00,483 | INFO | __main__ | Running GAM report_id=16521674517
+2025-12-29 14:08:00,484 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 14:08:00,985 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521674517
+2025-12-29 14:12:27,738 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-29 14:12:27,801 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpb3heqa5l/creds.json
+                    
+2025-12-29 14:12:28,070 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-29 14:12:28,516 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-29 14:12:28,517 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-29 14:12:28,517 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-29 14:12:28,520 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 14:12:29,137 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521679604
+2025-12-29 14:12:29,141 | INFO | __main__ | Running GAM report_id=16521674517
+2025-12-29 14:12:29,143 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-29 14:12:29,941 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521674517
+2025-12-31 04:40:02,166 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-31 04:40:05,411 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp9_54n6t8/creds.json
+                    
+2025-12-31 04:40:06,480 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-31 04:40:07,115 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 04:40:07,115 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 04:40:07,115 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-31 04:40:07,115 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-31 04:40:07,636 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521679604
+2025-12-31 04:40:07,648 | INFO | __main__ | Running GAM report_id=16521674517
+2025-12-31 04:40:07,649 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-31 04:40:08,225 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521674517
+2025-12-31 04:44:46,251 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16521679604 report_id2=16521674517
+2025-12-31 04:44:48,895 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpq8__ln8p/creds.json
+                    
+2025-12-31 04:44:49,337 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202508/NetworkService"
+2025-12-31 04:44:49,777 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 04:44:49,777 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 04:44:49,777 | INFO | __main__ | Running GAM report_id=16521679604
+2025-12-31 04:44:49,777 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-31 04:44:50,395 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521679604
+2025-12-31 04:44:50,395 | ERROR | __main__ | Report object: {
+    'id': 16521679604,
+    'name': 'Duration Check - 480x360 15s (16 max) MM',
+    'reportQuery': None,
+    'isCompatibleWithApiVersion': False
+}
+2025-12-31 04:44:50,395 | INFO | __main__ | Running GAM report_id=16521674517
+2025-12-31 04:44:50,395 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202508/ReportService"
+2025-12-31 04:44:50,925 | ERROR | __main__ | Saved report is empty or missing reportQuery for report_id=16521674517
+2025-12-31 04:44:50,925 | ERROR | __main__ | Report object: {
+    'id': 16521674517,
+    'name': 'Duration Check - 480x360 20s (21 max) MM',
+    'reportQuery': None,
+    'isCompatibleWithApiVersion': False
+}
+2025-12-31 04:44:50,925 | WARNING | __main__ | Report 1 returned empty DataFrame. Skipping processing.
+2025-12-31 04:44:50,925 | WARNING | __main__ | Report 2 returned empty DataFrame. Skipping processing.
+2025-12-31 08:00:29,842 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:00:31,397 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp1ggesfiy/creds.json
+                    
+2025-12-31 08:00:32,143 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:00:32,502 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:00:32,502 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:00:32,503 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:00:32,505 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:00:33,057 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:00:33,664 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:00:33,665 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:00:34,248 | INFO | gamservices | 16654247288 Report job status: IN_PROGRESS
+2025-12-31 08:01:04,250 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:01:04,615 | INFO | gamservices | 16654247288 Report job status: COMPLETED
+2025-12-31 08:01:04,616 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:01:05,395 | INFO | gamservices | 16654247288 Report is ready.
+2025-12-31 08:01:05,396 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654247288-e95dcf00-2b97-4259-a8a3-c224fef1cf0c?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767186366&Signature=hTScTAbJDpbi%2Bl/UKgEXwVAQtCpG3f15hLDlHZfs0UdiCS%2Byc6dFfdU4eBeRUmAc2fzvH0BkWVpPEzJLNznxQ9RqY8b8G42FNRqhOmeiVlE1glHCmjVlNiCMZ6gERfCk/h0EfN2RlzpKxhFUQCmNt5INNuZWP%2BQhdJdJg9QfBZXmriRn7x7jcUb9pkZsp8GNHMY/JCnJ57cIXBNdhzGxUf9mnusmQ6GX64fS6mkllrG06Ef6mRuAXdgzKUtcuQYRxNViSZFAlKdLOPHt2aBYVZcmNU5EV9Ac2nElV4HTChMiqOp8qQLKWOt83VoxXA4TUKmhCyciedfx/eoaW2u9/A%3D%3D
+2025-12-31 08:01:06,119 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 08:01:06,120 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:01:06,615 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:01:07,214 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:01:07,215 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:01:07,528 | INFO | gamservices | 16654251053 Report job status: IN_PROGRESS
+2025-12-31 08:01:37,530 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:01:37,846 | INFO | gamservices | 16654251053 Report job status: COMPLETED
+2025-12-31 08:01:37,847 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:01:38,576 | INFO | gamservices | 16654251053 Report is ready.
+2025-12-31 08:01:38,577 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654251053-712796d5-8f14-469b-ba18-54c57946302a?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767186399&Signature=XJo5/77e1lew23l/ca7YMLnBGNtaiPkIihdaOmdJsW6oevZFAp12H%2BfTbx7/nd%2BLU96R9Ir3OTzB4ssUGLq7fJVtUtf%2B5ZwWaBAY4%2B9tbl74TQOykrUHI4seBU8L8ybijeOyZwwUJoDMzlt6TBKOnuTSFmrvAZZYO7Af6NRFJaJXLv1hdm2d/i4FmckbbpNnlLS6bnCPP%2Bm8YYb7cFAEwC1vFlU5i5LlrXN4PtD2RG0Ycp8ZL%2BhvjmnHnPsaVOglikbd3GqZrMas2pxAAitvWoFOdqpGVWMCqCnnRn7upkDJUiRiSzZrfE4hnLckakG1dZaYxdTgog1d/VDJBOYZJg%3D%3D
+2025-12-31 08:05:29,482 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:05:29,514 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmps_puzd2r/creds.json
+                    
+2025-12-31 08:05:29,826 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:05:30,235 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:05:30,236 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:05:30,236 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:05:30,237 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:05:30,829 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:05:31,420 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:05:31,421 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:05:31,871 | INFO | gamservices | 16654278006 Report job status: IN_PROGRESS
+2025-12-31 08:06:01,874 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:06:02,192 | INFO | gamservices | 16654278006 Report job status: COMPLETED
+2025-12-31 08:06:02,193 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:06:03,141 | INFO | gamservices | 16654278006 Report is ready.
+2025-12-31 08:06:03,141 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654278006-a1dd9f8c-0fc9-4396-86a2-7d0ef0bb9fc6?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767186663&Signature=rBpyjCsQ4t2kKXNEuLb4QP9HEqlAzD4eSamwlyb9To/WP8BjOSTL/TN79Nvd63Nw351bAgNrDZfK4Nw/B/Rl4WoFGe3PC3Vfg1Cp%2BzyzLRecqxwKnMGT9j3HC/uYx87au1pimKx3uijQ5G4djAGWsB4YG0ZwGi8aDjFGJGvRw0qwpPrhjsoefIA5T/uYkJBNmqZ/t%2B2n0EbxBXbwOPjy/NIs1OJ7FvW97voHqnmJNRSpO6ELZRXPOdlagakdSFXYHx6PI3Ly1dWtYsap1NtW8FE/XvaciGnw2V%2BZy%2BGpcm397AvIJW8xBNgl1ry%2B45wHe%2BfPL9d6W%2BVqJed7cVjSow%3D%3D
+2025-12-31 08:06:03,855 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 08:06:03,856 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:06:04,370 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:06:05,000 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:06:05,000 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:06:05,320 | INFO | gamservices | 16654280510 Report job status: IN_PROGRESS
+2025-12-31 08:06:35,321 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:06:35,645 | INFO | gamservices | 16654280510 Report job status: COMPLETED
+2025-12-31 08:06:35,647 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:06:36,436 | INFO | gamservices | 16654280510 Report is ready.
+2025-12-31 08:06:36,437 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654280510-0f14cc93-f387-44d5-a088-3f8dbec8a287?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767186697&Signature=vffy9nAv98%2BlrDLPEGO3I7ZBENMXY5YsieCnMpPGppsFi8kCn05D9RVnE%2BV%2Bf0nQD2kbjA6ixWT5QEhiY1n4TM57afmfulNTodLLxRWw/tzo4WUtdQXJzSro34G5RsdzjzUTLsy8IANTf5F/isdFIZWJZUd1BrBqNZF2kaLoD/ELF9UcR5HVtXvWBqNpnH5Sjof4ANMYtK%2Bq88/k4EVL4b6mO171NfP574XDW/sjDlxNg2%2BrnCfg2yYeTg6601IhujtqDqCSh8qHjkeYivqrVVAiz3pywayBGnO%2BoNd2M9hVwxQszGIWRSPAj4SeNCsWfKNoV9yp8YVRY8kjzU%2BfzA%3D%3D
+2025-12-31 08:06:36,980 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_16s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_16s_2025-12-31.csv'
+2025-12-31 08:06:36,992 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 146 keys
+2025-12-31 08:06:36,996 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 08:06:36,997 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_21s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_21s_2025-12-31.csv'
+2025-12-31 08:06:37,002 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_21s_2025-12-31.csv with 11 keys
+2025-12-31 08:06:37,004 | INFO | __main__ | No NEW alerts for 21s Skip Not Enabled Alert
+2025-12-31 08:17:15,881 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:17:15,915 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp2xwpvjvz/creds.json
+                    
+2025-12-31 08:17:16,295 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:17:16,776 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:17:16,776 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:17:16,776 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:17:16,778 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:17,353 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:17,950 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:17:17,951 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:18,297 | INFO | gamservices | 16654321692 Report job status: IN_PROGRESS
+2025-12-31 08:17:48,299 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:48,640 | INFO | gamservices | 16654321692 Report job status: COMPLETED
+2025-12-31 08:17:48,641 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:49,389 | INFO | gamservices | 16654321692 Report is ready.
+2025-12-31 08:17:49,390 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654321692-121ff9ca-c4c9-480c-9765-f17c73dbd8ef?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767187370&Signature=E8bi7m8x0UeZHz82AUt3ruoKn57%2BpbhCsL5p/qeJ1owigAKvXi22yTxnadd0HLC5H0yHR0dKyskfiVCFJkHkiGK/SoZXGCSh80nuuZL%2B%2B6oA7NcQQ%2BtfM0TQ4M8gwmAhPNcTHOVPiH2U4DRPtQ2fptjuzMIMcX9WKwE/gJ8gDvdM5IYo88l0ofBtLWAiAcdhfebWCEruKDlIc5W5MndLGwj8CxICg3pwEgxKNP3/zZqkhbOX7sxMgMPHi1HngRjkSpDtI29vF0j7yUAyiFPrmrkUz7lSsVQuKN91Si1xE/vpQ/zTjPrBAfC03EhvP/8kbSh8%2B2xQQ5Uq%2Bm8p%2BMcTQw%3D%3D
+2025-12-31 08:17:50,024 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 08:17:50,025 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:50,521 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:51,107 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:17:51,109 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:17:51,440 | INFO | gamservices | 16654323245 Report job status: IN_PROGRESS
+2025-12-31 08:18:21,442 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:18:21,759 | INFO | gamservices | 16654323245 Report job status: COMPLETED
+2025-12-31 08:18:21,760 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:18:22,503 | INFO | gamservices | 16654323245 Report is ready.
+2025-12-31 08:18:22,503 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654323245-6b359263-d56d-4d4e-ad09-7ef9b41ddfd2?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767187403&Signature=X9W3XHvK16zC2I9ONYDo4VwJrEzd6YoyQ98lwbWw/mqjEn8lsThTjtc81GI0txF60HO/4sJjS9wo0ENbeAskCaY1keVgeie7nMQG4YLscNO3VYg8TxKZD9Sn9qqzGm/gcKCLU0tAzKJv59NeNI6IqdfspUjBQv2CIcEDENl/yuxvb2k33dcOANG6yi6FNbwxm1C92sUr%2BqT7vfjTBOzMX/AYVP5TLidU4YlQACRZxz3Dj3Zod1YEd9hF2BR7GszR9K7fgHIEH3guxYyNqeX5DkKmdYttR/4QSOSTvr04w784ZCecwaK2hEqXtQtiAyK3P19H6DRCk85QqHteog2DLg%3D%3D
+2025-12-31 08:18:23,148 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 232 keys
+2025-12-31 08:18:23,153 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 08:18:23,169 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_21s_2025-12-31.csv with 26 keys
+2025-12-31 08:18:23,171 | INFO | __main__ | No NEW alerts for 21s Skip Not Enabled Alert
+2025-12-31 08:25:21,597 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:25:21,635 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpud74dyd7/creds.json
+                    
+2025-12-31 08:25:21,962 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:25:22,719 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:25:22,719 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:25:22,720 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:25:22,722 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:23,319 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:23,915 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:25:23,915 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:24,225 | INFO | gamservices | 16654343223 Report job status: IN_PROGRESS
+2025-12-31 08:25:54,230 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:54,541 | INFO | gamservices | 16654343223 Report job status: COMPLETED
+2025-12-31 08:25:54,541 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:55,411 | INFO | gamservices | 16654343223 Report is ready.
+2025-12-31 08:25:55,411 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654343223-7040addc-35f1-409f-a1f3-990d7f3768db?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767187856&Signature=VzE0YLGsgJK%2BqSTv0DP8YTIgDXA7ytk7erXNBB0KHu4mWL8h8iIIYQppyzX9qZsYthz5KcQi6zTHHbsTvoGUs2Ie6oqCtLiGf2r8F18pjTVtdiHwTU72QfXlrWvbobK%2BF8mM89JTyPpqQPfPo3s%2BikTOcMRdBRsTbTGB53fYrzwDlTW%2BuUtpv1D/OYnd48lwzNDxAURxnqN1p1iX8uoQc6dmSGgWAglK0f7JORWH9d5X8Uvy%2B9JkfPTxqFwrpsCzahH8z3AnwmRgFIUJl43PRyrQ9Mx%2BZy4WyomWGZOFyQolkDaPwttxrL5BiOL4aTDuLwehijPWINl78P16ey3yWg%3D%3D
+2025-12-31 08:25:56,083 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 08:25:56,084 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:56,540 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:57,141 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:25:57,141 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:25:57,453 | INFO | gamservices | 16654344664 Report job status: IN_PROGRESS
+2025-12-31 08:26:27,466 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:26:27,769 | INFO | gamservices | 16654344664 Report job status: COMPLETED
+2025-12-31 08:26:27,770 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:26:28,560 | INFO | gamservices | 16654344664 Report is ready.
+2025-12-31 08:26:28,560 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654344664-5a16473e-91a3-4ede-82f7-62450ab20a4c?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767187889&Signature=J0b8%2BHedQe7TLfnHxJalmEpkSw8DaTNPkpF3brQLACaeLoeC24Hsi5iavLxyoyeoHYoz2ChrwllME0QuEi6tiKGb5NWxebnN9B6HRmo5pg8Sqks08dPYGEatLGU7qAtJacIdVy2v24aqDO5N6dnVlvE14NuzRapuzkn23kgwSByLZ8MtS48ImHX4pZiTiFg7F%2B92ljPMoPUd%2BwWCtErWts0KT%2B5CVmNtLM8iJA6mLF%2Bhw/nOF/JTo2JDLfTyQprDEb3M3UD9IbYagiZmhid53VaOFs6XS4U4ZHG7M3T/l8CSGd0nbxrd7TWaFaz%2BbCQx5noOGrDAyVVjO%2B5xF04L9Q%3D%3D
+2025-12-31 08:31:16,999 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:31:17,047 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp82w8zjmw/creds.json
+                    
+2025-12-31 08:31:17,379 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:31:17,862 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:31:17,862 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:31:17,862 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:31:17,862 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:18,505 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:19,110 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:31:19,110 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:19,448 | INFO | gamservices | 16654360415 Report job status: IN_PROGRESS
+2025-12-31 08:31:49,461 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:49,780 | INFO | gamservices | 16654360415 Report job status: COMPLETED
+2025-12-31 08:31:49,780 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:51,245 | INFO | gamservices | 16654360415 Report is ready.
+2025-12-31 08:31:51,245 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654360415-71a129d3-f3c6-4a59-8574-98eea71a7107?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767188211&Signature=GZRwOEbY4nULgeNmn67kPx17ZhFqb4X/cDOTBcvM73mQdm7CY5L%2BS0/KyA0fHHskXmnjUxrfFnueMbIEFGT/xy%2BbVmk0Etw%2BIv19AT1lhiMkqIGoDtTFFkXlr/lFvqIqinLc1fJkXvhsV8NWuLq/WqW%2BQNNn6L4mgOdTSX4P7zOhJVoVeRCrnLwwqQNe9L8L9PTbVcsBqzlJ2E7LyXeKv7qUMRUWlHgCdxq/UrslTSHrsuul/UrR3V0yFVmd3fRJNVqNjlR6DGmB0b0Kc2Fz5%2BzJ6ibX8%2Bq39Rjjp2vaizhuMSedGZlADIQZDMD4ICY9RYSGLFlLCzYNqj/CaGDjwA%3D%3D
+2025-12-31 08:31:51,921 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 08:31:51,921 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:53,094 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:53,682 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:31:53,682 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:31:54,016 | INFO | gamservices | 16654363049 Report job status: IN_PROGRESS
+2025-12-31 08:32:24,030 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:32:24,341 | INFO | gamservices | 16654363049 Report job status: COMPLETED
+2025-12-31 08:32:24,341 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:32:25,348 | INFO | gamservices | 16654363049 Report is ready.
+2025-12-31 08:32:25,348 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654363049-b705205d-82cd-46f5-af3f-c5ee1134b024?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767188246&Signature=wvKNtIDIV9nzwl5uq2NqdES34%2B6Sw2T0qb%2BwIlrJiTgrQ6RLpAq%2B6CiHPY/edwgZensu2PgF/JvRjnYMnoMBPMcVp6DLWaIjH5pHiiFfIIbPb2hov6m4LQcnhep7iviRVKqQW8WGlJa2gxl%2BoBdszdIuwQs4h6cNTRP0UZv8FR7UVFhDCviUkcyg0IqzXb4t9RLqrn1v8vL7IqTMv7oXe2HuKc3deJvqLT42Xi0G%2Bfr8yYyl75X%2BPTn5w6d%2Br40U9olf/g8juvxOOmEkjoR9s7NysxnaY24zy%2B3Gyql0M9QsbuUuDw0Rr4LkWnDMbPIATBx9Mw3s5B8kguJv790skg%3D%3D
+2025-12-31 08:32:25,866 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_16s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_16s_2025-12-31.csv'
+2025-12-31 08:32:25,876 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 86 keys
+2025-12-31 08:32:25,881 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 08:32:25,882 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_21s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_21s_2025-12-31.csv'
+2025-12-31 08:32:25,887 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_21s_2025-12-31.csv with 15 keys
+2025-12-31 08:32:25,889 | INFO | __main__ | No NEW alerts for 21s Skip Not Enabled Alert
+2025-12-31 08:48:30,336 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:48:30,442 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpfp49tqa8/creds.json
+                    
+2025-12-31 08:48:30,886 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:48:31,375 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:48:31,375 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:48:31,375 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:48:31,375 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:48:32,022 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:48:32,796 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:48:32,802 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:48:33,305 | INFO | gamservices | 16654408425 Report job status: IN_PROGRESS
+2025-12-31 08:49:03,312 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:49:03,721 | INFO | gamservices | 16654408425 Report job status: COMPLETED
+2025-12-31 08:49:03,724 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:49:04,642 | INFO | gamservices | 16654408425 Report is ready.
+2025-12-31 08:49:04,642 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654408425-3b26e88c-f468-425b-9d09-6e50a822c444?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767189245&Signature=qKkDTIKGUSRGiSd4NC24b7MeGZGt4YtHcYWKrYEoDluul2Ao27PTeol0QxzIxjO3%2BHgxe%2BiV2TYrSfRKNSal7GhWtGEavzFeOLUlmxrcp395F9lkZo4Te1mPpFNSU3rJZpnF2aIUmlzA9ZM8bAlR%2BiPV3OqIryRAInuMqCQenjsP832AJyb%2BoXJ5ngrIPoWYmAsUwnPx1KDzVvm91kEHP6SCSUAX4CPWjvGcNdlmiweYmgS1%2Bkl/t8yFqlX6j0%2BFcrqrWKE64cM/WI1J3PkkW%2BDhOeHUFTuCxAQ4xWXXXFHoQKJE7zI98/8W6m8Oh71gr7Zm6wYRO/EjYLDhSBi6DQ%3D%3D
+2025-12-31 08:49:05,445 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 08:49:05,447 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:49:05,947 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:49:06,546 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:49:06,546 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:49:06,851 | INFO | gamservices | 16654409709 Report job status: IN_PROGRESS
+2025-12-31 08:49:36,855 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:49:37,202 | INFO | gamservices | 16654409709 Report job status: COMPLETED
+2025-12-31 08:49:37,202 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:49:38,127 | INFO | gamservices | 16654409709 Report is ready.
+2025-12-31 08:49:38,130 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654409709-fe91f102-9fa5-43c1-9d8f-6da1199116bd?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767189278&Signature=kb5WKJJmE9jHeUDKBhJvevjfq/VuvTgH0EcBN0amDZRtgg%2B%2Bg7mE2DwQTUkrPN3dUC6ONJTxVWCfTOKYs5HpY8%2BOXzccijtXa2T6EBiVS5Fo3H/FtJc/HGo7ORZm8ojn3n8E7xP03y0FaMfX%2BVmcpcxnY0nC1KoqFtz7F/XBys%2B4w9ChlBcdNl3A5300cfH3VnvWz2OxbuNWLOte8v6Qh4pVX5kEonwDROdH6ZOrtQTiWUB9u3Zt6SHJIk0AAEcj/KYJ4zNAnRdHu0vo7WEZX/4CyuQ2IMQfH/bSwBXj2tD7JNUv5BXAlLAuvhZBYzyNwmzXhLPeSpnd1O1TW5fBGg%3D%3D
+2025-12-31 08:49:38,887 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 101 keys
+2025-12-31 08:49:38,896 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 08:49:38,920 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_21s_2025-12-31.csv with 18 keys
+2025-12-31 08:49:38,928 | INFO | __main__ | No NEW alerts for 21s Skip Not Enabled Alert
+2025-12-31 08:58:34,334 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:58:34,423 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpv83601pg/creds.json
+                    
+2025-12-31 08:58:34,864 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:58:35,425 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:58:35,425 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:58:35,425 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:58:35,425 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:58:36,040 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:58:36,659 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:58:36,660 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:58:36,990 | INFO | gamservices | 16654431804 Report job status: IN_PROGRESS
+2025-12-31 08:58:55,554 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 08:58:55,635 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpdh4r1fo7/creds.json
+                    
+2025-12-31 08:58:55,945 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 08:58:56,385 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 08:58:56,385 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 08:58:56,385 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 08:58:56,385 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:58:57,002 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:58:57,643 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:58:57,643 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:58:57,992 | INFO | gamservices | 16654432566 Report job status: IN_PROGRESS
+2025-12-31 08:59:27,994 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:59:28,317 | INFO | gamservices | 16654432566 Report job status: COMPLETED
+2025-12-31 08:59:28,317 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:59:29,092 | INFO | gamservices | 16654432566 Report is ready.
+2025-12-31 08:59:29,100 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654432566-38bdc7d9-0ab6-453c-96a2-692099c46956?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767189869&Signature=ma236TGFJzDScGbbXTVM92rQPBpveMjzXpAnpPgXrCFwOb1RsRzizbtQAWUul2PDNPHyr3SkL4ESYp/CcG0IDLxYvf/0utXuTbqMYZKD4az71ZMVN34QCCYQznv2Cz4U4rSertBypdlLjoI6VxLPlM6NnaTC09mYwfaos8cmadTxKMeSquMELNz6Hvxz/BEQXMOet5MV3kGiE4EXnfnr0nQQBc3euD%2BkSKdhkmoMCRZDpYeMGPXCSyVlYupvdtOt1wXtv9tTK7yL9cYHCfNvrgm9IGts1h3COyZkwGa8hXhT5AUaDIJPPgs4LCfbagdJRaFN1ElHbXJFrDP7fFTCpg%3D%3D
+2025-12-31 08:59:29,841 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 08:59:29,849 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:59:30,344 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:59:30,959 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 08:59:30,959 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 08:59:31,537 | INFO | gamservices | 16654433775 Report job status: IN_PROGRESS
+2025-12-31 09:00:01,543 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:00:01,847 | INFO | gamservices | 16654433775 Report job status: COMPLETED
+2025-12-31 09:00:01,847 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:00:02,661 | INFO | gamservices | 16654433775 Report is ready.
+2025-12-31 09:00:02,661 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654433775-a2aa6b92-0c08-428b-90ea-53a209b841b1?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767189903&Signature=Hu2Iy9WweipchXTMWEeuh4dA4piIWuIKxw8uTVVeOLaE%2BV6k5K2aqltLBkLS8jSLcFDcerZX81fCQzcbafmoee2gbOGaba0RyVV%2B2faK/YPQiNlqriAm2ZC7%2Ba2S1KP7AuUlZsApj2%2BAZtBOBsmLQ0xT7vJ8PX49W2wWAkNzE7v5XBxCp%2BXG5Pphd8vJpf1vaafro7i9Ba9WclhoZpRVcsuWPOOdFqjtvIpz/55sbl8%2Bz7ymXJO3akxe9WZ/lpQsu9JYeTIlbRYgy%2BVTcFAw60z7Lxqvg5sz7%2BATT67JP3yE9j5E7MyfTIv0Shl9XAo2RcNzO7IJXdr2gsmLeMkuBQ%3D%3D
+2025-12-31 09:00:03,342 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 87 keys
+2025-12-31 09:00:03,351 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 09:00:03,351 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 09:07:44,560 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:07:44,637 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmptx2olnj5/creds.json
+                    
+2025-12-31 09:07:45,540 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:07:46,020 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:07:46,020 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:07:46,020 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:07:46,020 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:07:46,634 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:07:47,360 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:07:47,360 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:07:47,752 | INFO | gamservices | 16654477074 Report job status: IN_PROGRESS
+2025-12-31 09:08:17,755 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:08:18,093 | INFO | gamservices | 16654477074 Report job status: COMPLETED
+2025-12-31 09:08:18,093 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:08:19,000 | INFO | gamservices | 16654477074 Report is ready.
+2025-12-31 09:08:19,000 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654477074-c713e36a-d47d-46c1-b942-7da7382d6db3?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767190399&Signature=B2ZADArI7HQGCjRtctVnsiqY1HcG7%2BOjn0mL0JiZbS0oegvX4DtemWGUO77klyDbgFfYVAfd5rjS5wcuoZUD2JQ%2Bulb2dwdsSpiMMoBQ71uxj0wLnvzWUbV95UPNkbkVbGPW63MKFGB/%2BmQDHQUWxSnJYmBFuhTnGSu/8JBDhRvyqufHloARzCscM8B/AFcmQFcukZvrsHVqn2Dsv1FDOphekpgBZfAcUq4BaUI9IRLZ9OxMvwm01m/sn8hLpAlFau82gs1BjMojWVaxSrF%2B7Ow8socnOgqPWrBDaxwjGIgkYzok9kf/dsuSeBThVuhYJTBUywH/mZzfEgrxXgmsnQ%3D%3D
+2025-12-31 09:08:19,773 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 09:08:19,785 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:08:20,439 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:08:21,054 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:08:21,056 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:08:21,369 | INFO | gamservices | 16654479434 Report job status: IN_PROGRESS
+2025-12-31 09:08:51,380 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:08:51,665 | INFO | gamservices | 16654479434 Report job status: COMPLETED
+2025-12-31 09:08:51,665 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:08:52,588 | INFO | gamservices | 16654479434 Report is ready.
+2025-12-31 09:08:52,588 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654479434-8075e080-8a38-44a6-a3b1-4fe29354f082?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767190433&Signature=Gggg0rV4rWHLDpDSr5LYZiolzu3XnRurz5wPPh64uzrtJ%2BeDnBtlTF5KJ1qUW9b/u1g8ZF6HiWVUhRPXEsq9zx8n4Q7Ylh03%2BGg6hn%2BWxbQE4YBDsquJTIOjUL09kwDnAzCLNuDK7GO49WhdZD8h09fK4NlSKIBwFDpTeSbey8mn65hrVueo/4N%2BQqUCG2JZ/B%2BYBSwVGSpu1hJRtpUDcjHp5DsRJMxpm5eHMmEt7Pq2miTuaiJLd9crRYvE65XB5/LaMSQyhEIumEBHMkS0WCwpzGCfQpOhQtGxq7n0nxYtEt03dowZlPYdLpGsIMNOu/L0hZJollGXNY/KHFTOiA%3D%3D
+2025-12-31 09:08:53,145 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 88 keys
+2025-12-31 09:08:53,151 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 09:08:53,151 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 09:17:17,621 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:17:17,697 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmphhh5avt8/creds.json
+                    
+2025-12-31 09:17:18,055 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:17:18,570 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:17:18,570 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:17:18,570 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:17:18,570 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:19,304 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:19,935 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:17:19,935 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:20,556 | INFO | gamservices | 16654509955 Report job status: IN_PROGRESS
+2025-12-31 09:17:50,563 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:50,889 | INFO | gamservices | 16654509955 Report job status: COMPLETED
+2025-12-31 09:17:50,889 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:51,697 | INFO | gamservices | 16654509955 Report is ready.
+2025-12-31 09:17:51,697 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654509955-2bd1e2f6-c25f-4ed6-9140-68f0f143c084?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767190972&Signature=WRp7g6glU2v1PaCIs4DoPsOGlqgStoEOj2ntzEfaVaEME1YKdEc0ngrcVH8K/aFxThfx8ofOPVCw1yzUCQSX2H40azSRAPVKUkqmcu6KCjgirK%2BcDFYANcTgn5DiFEfURA8tSxperivSl2wmxIkh4G6WYD5XDUtmbBI57oVKGdwrTcYyNE71ZC/MaPH4IJ/aY2pNTpSld4xE8mSwFGVtk%2BCESUHMDAZJuGvsMmNMhNMagIkjci5A4W8m1UruNpKLxNq%2BdCYpx8xWZxzPal6Sls3YZkiSBkuHEEikl9vw0scCyKLUPcH%2Bx3Rn%2Blc3Cqh1PNMDl79FcL/rHwSl68Wflg%3D%3D
+2025-12-31 09:17:52,370 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 09:17:52,370 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:52,972 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:53,573 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:17:53,573 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:17:53,911 | INFO | gamservices | 16654511535 Report job status: IN_PROGRESS
+2025-12-31 09:18:23,912 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:18:24,294 | INFO | gamservices | 16654511535 Report job status: COMPLETED
+2025-12-31 09:18:24,295 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:18:25,090 | INFO | gamservices | 16654511535 Report is ready.
+2025-12-31 09:18:25,090 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654511535-18082eb5-80fe-47cf-a96c-395815685af3?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767191005&Signature=0Dji2p%2BYgZ/3IVoqpiC5VMqgbHn3dbu4Vc0THjc5u6/oBVW60whU5mw4ieMzr9Qjxy9uInqCpdib5DMnzjt1S7SPcQlK9Jx05buQC87pdzjfhNR2HezynsqAcWHWahlLO5IlT5wzWS0XeTFN3ejYbsqgISuFTNWjSgvwVxPHcG9alPl2J1oWsOa1LvTCwUImAtRwe0PBnpAPE5%2BySqcRkxwm50Mgkdx3vX7MEcnqem8Kg19gtx8jLnsPhHNB8UBoW1zI7iJhDk4Iigk31ZapWyHN5RttYbZfQnWaUxFliff1HDz7CZFuJw%2BDF23EXTS/tgThfSPSabAUN6aeg1CadQ%3D%3D
+2025-12-31 09:18:25,648 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_16s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_16s_2025-12-31.csv'
+2025-12-31 09:18:25,649 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 1 keys
+2025-12-31 09:18:25,656 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 09:18:25,656 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 09:31:35,819 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:31:35,892 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp5f_k6ue0/creds.json
+                    
+2025-12-31 09:31:36,242 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:31:36,765 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:31:36,765 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:31:36,765 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:31:36,765 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:31:37,398 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:31:38,103 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:31:38,103 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:31:38,505 | INFO | gamservices | 16654549511 Report job status: IN_PROGRESS
+2025-12-31 09:32:08,510 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:32:09,231 | INFO | gamservices | 16654549511 Report job status: COMPLETED
+2025-12-31 09:32:09,231 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:32:10,160 | INFO | gamservices | 16654549511 Report is ready.
+2025-12-31 09:32:10,160 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654549511-00fc2ccc-04fa-4658-87ef-88cc0c3d31ba?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767191830&Signature=VhEM4o1m789LQ1/Kd8EIy%2BXEPq65ygzWVU5M005hki0UlrCW3NsHC5tqRG6aNTZr6Du%2BwIxg6Wc/oC4D%2B80a1t8pfB9tLVaEctXgOEUl/6yJr69c/hOcxKMJygroPxlNMgr1uxBZZwU0DMVoXJg/lvlnNGElR8kbun4NtRG0N/crGFJ8/sanDz9RQT3hC4BIiAuSA8bVU4kwb3zmwswyAlfuGuv8Yt6XPgQivDLA2h9SnLuLDnH/EctXXwgLY2IRykynOb3P0cPbjrklTa/wckpzvKcOvW6iplp8rRD6wPfnBn3rSAID2198SkXBV4UGrgH1KI%2BJyx08XRIcNgjRHQ%3D%3D
+2025-12-31 09:32:10,903 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 09:32:10,903 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:32:11,445 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:32:12,109 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:32:12,109 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:32:12,507 | INFO | gamservices | 16654551629 Report job status: IN_PROGRESS
+2025-12-31 09:32:42,510 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:32:42,843 | INFO | gamservices | 16654551629 Report job status: COMPLETED
+2025-12-31 09:32:42,843 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:32:43,937 | INFO | gamservices | 16654551629 Report is ready.
+2025-12-31 09:32:43,945 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654551629-2176cbe5-6c40-487a-bc47-e4a311547b2a?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767191864&Signature=ykz1SJWezcay4PFcHNcLtZgi5YGAgCke8VDw9Seoo%2BJb2dcKrNIOCaC1w9fsHYLwIzDHB8WVo4DGzt0v/OwM3HxYmrwIlFS78ogQAbvnVEAJLVD8L7oDLoCeF9BHu7F4ecl/9klG7rP%2BrG4L99rrsFh6kfvAWyjU/GtMThMOgOCpZ6y4nqQv351nFeoSHx2k/rj7LM41zrpFD1Ar2Qi75DP7EsW0cwp3FvtFjqzncynHAOCJ/R31YPxGWqMHbSesJiakv9jv21XW6T9IiGRBbmp1iRnSEy18UEbQ480wtwPtvwwyMF%2BjvZoozFU7e5QljOjt9sJ8trSZJGUU1IWZKQ%3D%3D
+2025-12-31 09:32:44,611 | INFO | __main__ | No NEW alerts for 16s Skip Not Enabled Alert
+2025-12-31 09:32:44,611 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 09:36:57,766 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:36:57,838 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp29r0ttot/creds.json
+                    
+2025-12-31 09:36:58,237 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:36:58,749 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:36:58,749 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:36:58,749 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:36:58,749 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:36:59,393 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:37:00,049 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:37:00,051 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:37:00,456 | INFO | gamservices | 16654564564 Report job status: IN_PROGRESS
+2025-12-31 09:37:26,488 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:37:26,561 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpph6h3rl0/creds.json
+                    
+2025-12-31 09:37:26,870 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:37:27,369 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:37:27,369 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:37:27,369 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:37:27,369 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:37:28,005 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:37:28,720 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:37:28,723 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:37:29,122 | INFO | gamservices | 16654565783 Report job status: IN_PROGRESS
+2025-12-31 09:37:59,131 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:37:59,536 | INFO | gamservices | 16654565783 Report job status: COMPLETED
+2025-12-31 09:37:59,544 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:38:00,356 | INFO | gamservices | 16654565783 Report is ready.
+2025-12-31 09:38:00,356 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654565783-f04a245e-043d-4ebf-ae15-55f268be5e9d?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192180&Signature=nWNbW4ziKGlcHIoSBJbdnX4xA/qwB/Fuzm4Hmne6YitAgW8vPonNKNFBH7SS7oCBaAi5q3WP1Dqca/WzaA9hLtzUelx1STtrWbOBADgg1DO1tne4/vJbY08IFTBr3u2fFo3V5mEzVkPdWPyl46gYWX/4W01rOLvl%2BItI9/Qc9vTpe3DAtaRDRSet%2BGBXkzbURrjcgmXvHI89%2BdKvwrpPiO5lbsUNqnXTNNWXXlKXGAwd2NCk9HP5Qu10FDv/My%2BshBfc6AfCUwkokOycNsdAOgKZqT1V0nez9exLkUkXi%2BVjPtwbA/vpwuzCpSWKWNsyK0ws2ozRldndEu6JdVdfzw%3D%3D
+2025-12-31 09:38:01,092 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 09:38:01,092 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:38:01,689 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:38:02,311 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:38:02,311 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:38:02,716 | INFO | gamservices | 16654567086 Report job status: IN_PROGRESS
+2025-12-31 09:38:32,719 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:38:33,125 | INFO | gamservices | 16654567086 Report job status: COMPLETED
+2025-12-31 09:38:33,133 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:38:34,153 | INFO | gamservices | 16654567086 Report is ready.
+2025-12-31 09:38:34,153 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654567086-14a5de7e-c98e-43fe-9bc7-41ff610c5269?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192214&Signature=j37J7gr9tZWvEoyi42L0u3wPCMD3n7buXrwyviT1P3CQY6UPWblZ7X%2BBn4Ilydxolc5PDXGCdUlwXOh9mKvyaTQovBv0UK/KhFHKINH88vbLA8Y3H1xtr8ZoSZNtmGmH5p%2BEWfNqcQkm6Mm73ERqGGqNJXVlPcXZjYUz3S%2BcxsVBhl3XdqEUdla1ULHLOxx6V0Ur2KFMME6coAW16QAS4xKFiKhgpjPWveuVp0xBbV5HLnQLRbnFH1AriQMKcQIe3LDlfuTnY%2BqVHyr1Z3mj%2B8MmO5qeSqyASr0np6joy1M4L8pbvH0WTSjF2/0vLCWEnPQfaRiiCXJ9h9WYsC7ikQ%3D%3D
+2025-12-31 09:38:34,701 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_16s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_16s_2025-12-31.csv'
+2025-12-31 09:42:32,669 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:42:32,735 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpo3oxq4jj/creds.json
+                    
+2025-12-31 09:42:33,082 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:42:33,668 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:42:33,668 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:42:33,668 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:42:33,668 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:42:34,387 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:42:35,102 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:42:35,104 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:42:35,413 | INFO | gamservices | 16654578220 Report job status: IN_PROGRESS
+2025-12-31 09:43:05,420 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:43:05,736 | INFO | gamservices | 16654578220 Report job status: COMPLETED
+2025-12-31 09:43:05,736 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:43:06,626 | INFO | gamservices | 16654578220 Report is ready.
+2025-12-31 09:43:06,626 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654578220-7849c11c-086e-4a74-badf-3a20cf394e29?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192487&Signature=IMiHSpFUQC9k8F4mMzF8tIh1XfIcwwsnq7W9C5%2BG5NHQqLSdI98KUQmyXKtD6ObW5K/WL5hVxWdc3Iwm6O4JAHW9izsvhQzTwrNrV1um2rZD/tlKiprRUHLJMRbjITg56AJtbc0hrLnlkpJpcesdk4QtrOM%2ByRHYKO2ncUidlZ9PQEDYY1Kqy36Ts7319vlNIeYj6yBmkp9OMhkIY3u9kZnNu3WdEBF4WlrrfOZZoAEDhv6T3LaAZKfYwtMd2/VqOpO6SFnbN/abUUqRRDJ%2BrFqpwXVoBM1gLGGQSCUGrRfW87ZEKP05Sr2tc%2Bd0dgc3kbOpXbXcpaWUrSljt/F9fg%3D%3D
+2025-12-31 09:43:07,392 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 09:43:07,392 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:43:07,971 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:43:08,581 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:43:08,588 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:43:08,993 | INFO | gamservices | 16654579612 Report job status: IN_PROGRESS
+2025-12-31 09:43:38,999 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:43:39,312 | INFO | gamservices | 16654579612 Report job status: COMPLETED
+2025-12-31 09:43:39,320 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:43:40,132 | INFO | gamservices | 16654579612 Report is ready.
+2025-12-31 09:43:40,132 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654579612-25b52084-2427-45c3-abf4-a3abd87c6dbd?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192520&Signature=N1RghTBiZFFJrPUquPpR/bx27By2%2BpcJkSJ9/t5qY3KvoyXS5E5RKkaix25aCn6DIDb0ON3bGDQSfzXNeUPp%2BE4Dc2%2BJ8i3BwTR/zr/zvnGnwUrhSs5dl7ZipPBjz2Q8XtxqletBm4tjVWY90u26PIhWdqeNHB0l3h1igcBhC6rgOZXxEH5sSJ437ij5Ord%2BSykpnXyJytlh/lx2nIp03P/9z/n07fx1I8r99UqTaUx9GzYRnfXpFSExdpDzazXS1e%2BLbSZdMJojFw9A5v/f2B/bMZ2hgvVNXLvt%2BSxZQ2LNut72rHBCJKIsgv2usfPnPe/QQV2cmIjVmk32/2sN1g%3D%3D
+2025-12-31 09:43:40,668 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_16s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_16s_2025-12-31.csv'
+2025-12-31 09:43:41,052 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 09:43:41,060 | INFO | __main__ | Sending Slack alert for 16s Skip Not Enabled Alert
+2025-12-31 09:43:41,562 | INFO | slack_notification | Slack alert sent successfully
+2025-12-31 09:43:41,568 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 1 keys
+2025-12-31 09:43:41,568 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 09:46:01,290 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:46:01,490 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp1sskrxye/creds.json
+                    
+2025-12-31 09:46:01,893 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:46:02,455 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:46:02,455 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:46:02,455 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:46:02,455 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:03,379 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:04,093 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:46:04,094 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:04,422 | INFO | gamservices | 16654585973 Report job status: IN_PROGRESS
+2025-12-31 09:46:34,439 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:34,746 | INFO | gamservices | 16654585973 Report job status: COMPLETED
+2025-12-31 09:46:34,748 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:35,632 | INFO | gamservices | 16654585973 Report is ready.
+2025-12-31 09:46:35,632 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654585973-bf8f8a8a-7d7d-465b-ab5c-568a17061008?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192696&Signature=XuP46%2B7jANuCie%2BXbDgiRDceA1Kix6XB40p6hsOxXTIsJiTrsRiuvRvCRRFKfIQOo1AQ2u4etRIlIfN0UxV90MF66jx5JpC4lsrSfhmoMe1f/HYR59ejd0zCpp/ptqmdosQtffQYgHQTf4/oH0s3Za4JoxaIHx4%2BGFVagcxl6n2rN1xtXq2oQZtFvyafjrgakrgYRvN0rTx2Rkqfjn72/GsZGgiRBb78tGA4ViZ7lbZnu/B3mH6JbDiOqYpup3kg4roQtPx2NK8SRGznkKUst35JnGCNuLP/kI6F6K/LgfAJXh/EdERBgg2Lnas8P3ZQkQWVXf5%2BH6OEDKfh8O8K%2Bw%3D%3D
+2025-12-31 09:46:36,577 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 09:46:36,577 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:37,168 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:37,765 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:46:37,765 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:46:38,100 | INFO | gamservices | 16654587352 Report job status: IN_PROGRESS
+2025-12-31 09:47:08,103 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:47:08,510 | INFO | gamservices | 16654587352 Report job status: COMPLETED
+2025-12-31 09:47:08,510 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:47:09,393 | INFO | gamservices | 16654587352 Report is ready.
+2025-12-31 09:47:09,393 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654587352-6cad30a5-c1fe-4bd0-ad9e-fc58d00cdcde?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192730&Signature=A11fKtwKZNhnntGAOyLq8RikKWbofYgndGGxuYoGqQ5Px7UEMAdwpHsiAhQf/xvjUaneTEshq1bJbLToFLixwO5fgiY/BwHRCSFoI%2BN1JH5ZZkP8AkjcmcGLp3swzlXhcONsE/evsgJHCYtSMY/ESJrIYf0/hrGtdMV8EDe25N8Xil0yqbL%2Bm/qk6kCwpo97teeBDHmKYtuyisVIYfFkaeCEFK5V/EAh6f2CepJUBKY4Xe/vBA67ZF25u5agnoTENXgWkPSJOVd%2BsFxrauJImKZvGmAtdVBzppGkjtWkqsSfKRbDz4rOQYRIC/2lVmvPVbD6qkhCC71sdZyiqYCv2Q%3D%3D
+2025-12-31 09:47:09,993 | INFO | __main__ | No existing S3 dataset found at ./skip_not_enabled_16s_2025-12-31.csv: [Errno 2] No such file or directory: './skip_not_enabled_16s_2025-12-31.csv'
+2025-12-31 09:47:10,375 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 09:47:10,616 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 09:47:10,861 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 09:47:11,100 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 09:47:11,346 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 09:47:11,599 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 09:47:11,599 | INFO | __main__ | Sending Slack alert for 16s Skip Not Enabled Alert
+2025-12-31 09:47:11,986 | INFO | slack_notification | Slack alert sent successfully
+2025-12-31 09:47:11,997 | INFO | __main__ | Updated S3 state at ./skip_not_enabled_16s_2025-12-31.csv with 16 keys
+2025-12-31 09:47:11,998 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 09:50:13,861 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 09:50:13,958 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp3hi49tak/creds.json
+                    
+2025-12-31 09:50:14,319 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 09:50:14,804 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 09:50:14,806 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 09:50:14,806 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 09:50:14,806 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:15,404 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:15,957 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:50:15,957 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:16,387 | INFO | gamservices | 16654595174 Report job status: IN_PROGRESS
+2025-12-31 09:50:46,388 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:46,701 | INFO | gamservices | 16654595174 Report job status: COMPLETED
+2025-12-31 09:50:46,701 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:47,619 | INFO | gamservices | 16654595174 Report is ready.
+2025-12-31 09:50:47,619 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654595174-d1393d7c-d107-4af0-9296-15f9b2a18550?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192948&Signature=PrINWqPg/TN%2Bywl529hVXRL%2BFqoM5JG3Lhr%2BmzJOicjekWsybj0/T8jsXhollpjDQlop1a3Kmhf%2B7zjlPs1gx4NVLHLWv9aie53q/6CUpvSAUTyZPMXrsWZaO9f9M%2BodvOSa1DL5KXFR62a1r6JbRKBfRPMJm8aKXi3uEKmaYalcW1blM8pBv9OzpDeT2GeC6qdKSo08PqliXIW5r0a%2BYaM5Bx5S/AOIX2U8iluygXZRqFJAjM0kkY5wYCXODvUizFxgKOkMyfdNiIJWMPtFiWDW7khOewPC8wnq88CpSxavVZ55dUX2FVPUzXoQg3gHrFN//N07dwD%2Bs8o3BNdivg%3D%3D
+2025-12-31 09:50:48,549 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 09:50:48,550 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:49,150 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:49,766 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 09:50:49,769 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:50:50,176 | INFO | gamservices | 16654596579 Report job status: IN_PROGRESS
+2025-12-31 09:51:20,178 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:51:20,507 | INFO | gamservices | 16654596579 Report job status: COMPLETED
+2025-12-31 09:51:20,515 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 09:51:21,361 | INFO | gamservices | 16654596579 Report is ready.
+2025-12-31 09:51:21,361 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654596579-7c459206-cc17-457a-8b28-a9428d368b78?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767192982&Signature=sj1LmFIf7nkHDJDnSGdLmXIwz23ptCOdWIvbeY05suhYECwf8l3WqZlDrAeeL9q45/CPGCCZYyfhSV/PQMMl9s4F1FunQGzObcoVaJXjlQ9hfl5Us%2Bh6ok4ijteGZqO7VfIMgV48UiGJZlI/7KiWNSZ3XCyI9mFbOijByzlX689PcWi7SQX815OwYcxnv44kweqVyWycK1YQElT8jzlF2dDt5C2Nd6ng/uKyGQ0IAHHdcdPnov/HkxeFTaZ8kfrTEDz/mfrzooDAzzzSVReeVo3/YkSKwfgtiF9NbYo0/FesqZodvTrGf83c6ACm9qovy7x5rxUddxAXffTt6AEz1w%3D%3D
+2025-12-31 09:51:21,809 | INFO | __main__ | No violations for 16s Skip Not Enabled Alert
+2025-12-31 09:51:21,809 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 10:07:54,231 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 10:07:54,308 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmp3ejcgqw7/creds.json
+                    
+2025-12-31 10:07:55,155 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 10:07:55,507 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 10:07:55,508 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 10:07:55,508 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 10:07:55,509 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:07:56,064 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:07:56,653 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 10:07:56,654 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:07:56,973 | INFO | gamservices | 16654664188 Report job status: IN_PROGRESS
+2025-12-31 10:08:26,975 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:08:27,301 | INFO | gamservices | 16654664188 Report job status: COMPLETED
+2025-12-31 10:08:27,303 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:08:28,086 | INFO | gamservices | 16654664188 Report is ready.
+2025-12-31 10:08:28,087 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654664188-5b2b5525-9e0a-4f1c-af0e-a6e722232c61?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767194008&Signature=xNTuSrpvjex5nFzxfsM59HW%2B%2BAOcLeGHh1ToC08CM3pq5DaPD1CCTXMuDTQnMjgPd3MHDa5qfjdtWc4V97e4UjKQTnniecrGKF8MrpBJlmI7uW5nCGhxI2TWLzNoO4NB%2BSppF%2B8TOlbtLe36Nw3zi%2BwLRnM/577HofxPFrasaHUSlcbnVbe4VEqgpyr4iKBUmVxIad/RMDliXJ4V6rIiP0jiUPCoYZDKcFn/QfJXbZa/MBEthO625QA1rJiq6SWwZV%2BDJh0BpOI5RHmt1E9iCfA5kvTFSBhFjSd7MLe81/%2BSnIvNNRUODvmTIgORkX6N2hiHOmS71Wl7pwsaJqba/w%3D%3D
+2025-12-31 10:08:28,936 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 10:08:28,937 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:08:29,478 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:08:30,076 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 10:08:30,078 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:08:30,404 | INFO | gamservices | 16654666782 Report job status: IN_PROGRESS
+2025-12-31 10:09:00,406 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:09:00,739 | INFO | gamservices | 16654666782 Report job status: COMPLETED
+2025-12-31 10:09:00,740 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:09:01,547 | INFO | gamservices | 16654666782 Report is ready.
+2025-12-31 10:09:01,548 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654666782-e4a8541c-f9ae-401f-854c-7686b96c22b9?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767194042&Signature=Y7G2m/X8GmuIzLGpApGQsNyNbrwUuMVeeIsudfHUw7L%2BJpIUm8mo24P0CQGRY0UbllLTtKTZ0iaAikron581YZmMuJi3%2BWLsvei3eAvwJZRNe7D2s1Qdp6Fep6FFtuvsI8wqvQtgHfhSLrVPxm%2BrLHa0Lyz/zxsymxLKECwtOt1DHoG5Rvf4i1gPJLmgepgbJ4160elhKtosZYKqzWXihRQn8C1AE2TdZrmg5FT0Ax2OLwrm1M69cpdYGyOPVvF1hygBA%2B%2Bbwjd157VGWDobgQLcrlzQJV/xdPAr%2BTYdjfXBFEArlbc6r1UqXOhuKsd/ULwtNJkBMlkQeNY2Cr6b5w%3D%3D
+2025-12-31 10:09:04,804 | INFO | __main__ | No existing S3 dataset found at s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv: No files Found on: s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv.
+2025-12-31 10:09:05,166 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 10:09:05,167 | INFO | __main__ | Sending Slack alert for 16s Skip Not Enabled Alert
+2025-12-31 10:09:05,558 | INFO | slack_notification | Slack alert sent successfully
+2025-12-31 10:09:08,400 | INFO | __main__ | Updated S3 state at s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv with 1 keys
+2025-12-31 10:09:08,401 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
+2025-12-31 10:12:37,490 | INFO | __main__ | Starting skip_not_enabled-check main: report_id1=16588099506 report_id2=16588104289
+2025-12-31 10:12:37,550 | INFO | gamservices | 
+                    ad_manager:
+                        application_name: MyGAMReportScript
+                        network_code: 40576787
+                        path_to_private_key_file: C:\Users\ADMIN\AppData\Local\Temp\tmpd8ob3c48/creds.json
+                    
+2025-12-31 10:12:37,842 | INFO | googleads.soap | Request made: Service: "NetworkService" Method: "getCurrentNetwork" URL: "https://ads.google.com/apis/ads/publisher/v202511/NetworkService"
+2025-12-31 10:12:38,300 | INFO | gamservices | Current network has network code '40576787' and display name 'Vevo - DFP'.
+2025-12-31 10:12:38,300 | INFO | __main__ | GAM clint verified and ready to work....
+2025-12-31 10:12:38,301 | INFO | __main__ | Running GAM report_id=16588099506
+2025-12-31 10:12:38,301 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:12:38,891 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:12:39,454 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 10:12:39,455 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:12:39,770 | INFO | gamservices | 16654682880 Report job status: IN_PROGRESS
+2025-12-31 10:13:09,772 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:13:10,093 | INFO | gamservices | 16654682880 Report job status: COMPLETED
+2025-12-31 10:13:10,094 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:13:10,892 | INFO | gamservices | 16654682880 Report is ready.
+2025-12-31 10:13:10,892 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654682880-542c98b9-960a-4d4c-a765-115bf5bd210c?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767194291&Signature=VNeLX%2B9QxpMOsmZvGppgnRy51EusTJJsmahaWbwjJgP9aZlk/o7xV0TgDK8WtXvLpLgSyYS9OPat9Pbbkwrf80KgbQMC5cxBJDvGlO/0m3beYjHCxtxvpazJHo8SQGVemN%2BoJGMb4YPubwk4wVJR2hDkjvFk%2BoIakk%2BHjrIYvGmvsK7EYSFrJrAt3LAfY9Il06Op6S%2BJ/umWIy6zZEIcaoAfw5XeTmZwjJ77bRe83RTiR7eLb4WWukcKfRRpQeQtMbKX2QmWjqUdqZ2dch6r0XQNn1OLX4cP8xmF0F9iBh1w3u3dWLBpHT%2BwnGV6xX6LmZ5IQDrBu//n54bIJj9goQ%3D%3D
+2025-12-31 10:13:11,601 | INFO | __main__ | Running GAM report_id=16588104289
+2025-12-31 10:13:11,601 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getSavedQueriesByStatement" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:13:12,105 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "runReportJob" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:13:12,699 | INFO | retry_logic | Running (1): fetch_report_url()
+2025-12-31 10:13:12,701 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:13:13,022 | INFO | gamservices | 16654684575 Report job status: IN_PROGRESS
+2025-12-31 10:13:43,023 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportJobStatus" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:13:43,346 | INFO | gamservices | 16654684575 Report job status: COMPLETED
+2025-12-31 10:13:43,348 | INFO | googleads.soap | Request made: Service: "ReportService" Method: "getReportDownloadUrlWithOptions" URL: "https://ads.google.com/apis/ads/publisher/v202511/ReportService"
+2025-12-31 10:13:44,140 | INFO | gamservices | 16654684575 Report is ready.
+2025-12-31 10:13:44,140 | INFO | gamservices | https://storage.googleapis.com/dfp-report-export/40576787-16654684575-de7cfaff-e0c4-4075-b6b9-38fc6c89d036?GoogleAccessId=376921769015-q0sqoemp6u2bu3hopfa7husqdb5dvi8g@developer.gserviceaccount.com&Expires=1767194324&Signature=mY/AWugoityTqnCOC5wzMd0NgtJBw5jiQPCfRgMEk7DLv7XRgzNi9SwXUgcpXQIH3QADiDnP8W0zrSaaLJ4fdA7Cn4A0QuC/yMLIkP%2BT556dwEi7ZclCWxHO4tfDqZNnreO8pcsK2xY8dhdahKec6kVA5aikiqF2LV3bLZCk4zt7G/dagxecRYwyrUWYoV4PmHo76jJz4rPULHEXt%2BBsL3pQJnSCmJdxiuxNIhV2JF0Urtdxlnk29AkEt9NXo6TyW9%2BoPGaEcv96p457Oyu4EIw5OY9oo0oj6R9/atEkQPOpjVRgfeoeSWCrhEpfMiAUlwf8mPzILJGDaWLBpwpYtg%3D%3D
+2025-12-31 10:13:47,112 | INFO | __main__ | No existing S3 dataset found at s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/16sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv: No files Found on: s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/16sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv.
+2025-12-31 10:13:47,516 | INFO | slack_notification | {'ok': False, 'error': 'users_not_found'}
+2025-12-31 10:13:47,518 | INFO | __main__ | Sending Slack alert for 16s Skip Not Enabled Alert
+2025-12-31 10:13:47,867 | INFO | slack_notification | Slack alert sent successfully
+2025-12-31 10:13:50,518 | INFO | __main__ | Updated S3 state at s3://vevo-ds-common.scratch-prd/16sec_20sec_Creative_size_skip_enable/16sec_Creative_size_skip_enable/skip_not_enabled_16s/date=2025-12-31.csv with 1 keys
+2025-12-31 10:13:50,519 | INFO | __main__ | No violations for 21s Skip Not Enabled Alert
